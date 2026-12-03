@@ -172,6 +172,3 @@ Note: the auth cookie is set with `secure: true` and `sameSite: "none"`, so brow
 | `npm run preview` | Preview the production build |
 | `npm run lint`    | Run ESLint |
 
-## Deployment
-
-The backend is deployed on Render, and the frontend calls it at `https://memorymiles-backend-y80z.onrender.com/api`. CORS accepts any origin with credentials, so the frontend can be hosted on any domain.
